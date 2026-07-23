@@ -1,0 +1,30 @@
+# Environment Variables
+.env
+
+# Virtual Environment
+venv/
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Streamlit (keep config.toml tracked for the theme; ignore local secrets)
+.streamlit/secrets.toml
+
+# VS Code
+.vscode/
+
+# JetBrains IDE
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Local sign-in records contain personal data (name, age, email) — never commit
+data/*.jsonl
+data/users.json
+data/admins.json
+data/.jwt_secret
+data/shared_reports/
